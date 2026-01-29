@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <!--form validation-->
+<form onsubmit="return validate()">
+<input id="email" placeholder="Email">
+<button>Submit</button>
+</form>
+
+<script>
+function validate(){
+ let e=document.getElementById("email").value;
+ alert(/\S+@\S+\.\S+/.test(e));
+ return false;
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!--add background color to div-->
+    <div id="box">hello</div>
+    <script>
+        function addBg(){
+            document.getElementById("box").style.background="yellow";
+        }
+        addBg();
+
+    </script>
+    <!--random background color(math.random)-->
+    <script>
+        document.body.style.background =
+        `rgb(${Math.random()*255},${Math.random()*255},${Math.random()*255})`;
+    </script>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body onload="showModal()">
+<div id="root"></div>
+<script>
+function showModal(){
+document.getElementById("root").innerHTML = `
+<div class="modal d-block">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-body">Task 14.5 Modal</div>
+    </div>
+  </div>
+</div>`;
+}
+</script>
+</body>
+</html>
+
+
+  
+
+
+
+

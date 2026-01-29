@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <!--movie api-->
+<div id="out"></div>
+<script>
+fetch("https://www.omdbapi.com/?s=batman&apikey=564727fa")
+.then(r=>r.json())
+.then(d=>out.innerHTML=d.Search[0].Title);
+</script>
+</body>
+</html>
+
+
+<!--callback-->
+<!DOCTYPE html>
+<html>
+<body>
+<script>
+function getData(name,cb){ cb(name); }
+getData("Bhargavi",x=>document.write(x));
+</script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Task 16 - Loops</title>
+</head>
+
+<body>
+
+<h2>Task 16 Outputs</h2>
+<p id="even"></p>
+<p id="vowel"></p>
+<p id="count"></p>
+<p id="charCount"></p>
+<p id="sumAvg"></p>
+<p id="largest"></p>
+
+<script>
+// 1. Even numbers upto N
+let n = 10, evenNums = "";
+for(let i=2;i<=n;i+=2){
+  evenNums += i + " ";
+}
+document.getElementById("even").innerText = evenNums;
+
+// 2. Vowel or Consonant
+let ch = "a";
+document.getElementById("vowel").innerText =
+ "aeiou".includes(ch) ? "Vowel" : "Consonant";
+
+// 3. Count Even and Odd (1 to 999)
+let even = 0, odd = 0;
+for(let i=1;i<=999;i++){
+  i % 2 === 0 ? even++ : odd++;
+}
+document.getElementById("count").innerText =
+ "Even: " + even + " , Odd: " + odd;
+
+// 4. Count occurrence of character
+let str = "hello", char = "l", count = 0;
+for(let x of str){
+  if(x === char) count++;
+}
+document.getElementById("charCount").innerText = count;
+
+// 5. Sum and Average of array
+let arr = [1,9,8], sum = 0;
+for(let x of arr){
+  sum += x;
+}
+document.getElementById("sumAvg").innerText =
+ "Sum = " + sum + ", Average = " + (sum/arr.length);
+
+// 6. Largest number in array
+let numbers = [3,9,2], max = numbers[0];
+for(let x of numbers){
+  if(x > max) max = x;
+}
+document.getElementById("largest").innerText = max;
+</script>
+
+</body>
+</html>

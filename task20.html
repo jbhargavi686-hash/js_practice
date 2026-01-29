@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Task 20 - Advanced JavaScript</title>
+</head>
+
+<body>
+
+<h2>Task 20 Outputs</h2>
+<p id="gt20"></p>
+<p id="lt20"></p>
+<p id="filterId"></p>
+<p id="oddEven"></p>
+<p id="book"></p>
+<p id="animal"></p>
+
+<script>
+// 1. First element greater than 20
+let arr1 = [5, 25, 10];
+document.getElementById("gt20").innerText =
+  arr1.find(x => x > 20);
+
+// 2. First element less than 20
+let arr2 = [50, 30, 10];
+document.getElementById("lt20").innerText =
+  arr2.find(x => x < 20);
+
+// 3. Filter data based on ID
+let users = [{id:1},{id:2},{id:3}];
+document.getElementById("filterId").innerText =
+  JSON.stringify(users.filter(u => u.id === 2));
+
+// 4. Check odd or even
+let nums = [90, 89, 56, 45];
+let result = "";
+nums.forEach(n => {
+  result += n + " - " + (n % 2 === 0 ? "Even" : "Odd") + " | ";
+});
+document.getElementById("oddEven").innerText = result;
+
+// 5. Book class
+class Book{
+  constructor(pages, author){
+    this.pages = pages;
+    this.author = author;
+  }
+  type_of_book(){
+    return "Story Book";
+  }
+}
+let b = new Book(120, "ABC");
+document.getElementById("book").innerText =
+  b.type_of_book() + ", Pages: " + b.pages + ", Author: " + b.author;
+
+// 6. Animal class
+class Animal{
+  constructor(name, gender, disease){
+    this.name = name;
+    this.gender = gender;
+    this.disease = disease;
+  }
+  walk(){ return "Walking"; }
+  eat(){ return "Eating"; }
+  climb(){ return "Climbing"; }
+}
+let a = new Animal("Dog","Male","None");
+document.getElementById("animal").innerText =
+  a.walk() + ", " + a.eat() + ", " + a.climb();
+</script>
+
+</body>
+</html>
